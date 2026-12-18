@@ -2,6 +2,8 @@
 title: Presentations
 ---
 
+{{< include "_invited-lectures.qmd" >}}
+
 ## Topics
 - [Aarc 2012 Tcco2 Guideline](aarc-2012-tcco2-guideline.qmd)
 - [Aarc Coding Guidelines Procedures](aarc-coding-guidelines-procedures.qmd)
