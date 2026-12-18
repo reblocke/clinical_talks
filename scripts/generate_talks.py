@@ -168,8 +168,10 @@ def write_section_index(section_title: str, pages: list[dict], output_path: Path
         f"title: {section_title}",
         "---",
         "",
-        "## Topics",
     ]
+    if section_title == "Presentations":
+        lines.extend(['{{< include "_invited-lectures.qmd" >}}', ""])
+    lines.append("## Topics")
     for page in pages:
         relative = Path(page["path"]).name
         lines.append(f"- [{page['title']}]({relative})")

@@ -25,6 +25,8 @@ Site: https://reblocke.github.io/clinical_talks/
 - Keep `.nojekyll` at the repo root.
 
 ## Generate / update talk pages
+Add invited lecture citations and links to official slides in `talks/presentations/_invited-lectures.qmd`. The presentations index includes this file each time it is generated.
+
 When you add or change source material in `archive/`:
 1. Rebuild the manifest:
    - `python3 scripts/build_manifest.py`
